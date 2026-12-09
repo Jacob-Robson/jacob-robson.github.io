@@ -1,4 +1,4 @@
-import { Routes, Route, HashRouter } from "react-router-dom";
+import { Routes, Route } from "react-router-dom";
 
 import Header from "./components/Header/Header";
 import Footer from "./components/Footer/Footer";
@@ -21,7 +21,7 @@ export default function App() {
     <div className="app">
       <Header />
 
-      <HashRouter><Routes>
+      <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/calendar" element={<Calendar />} />
@@ -34,7 +34,7 @@ export default function App() {
         <Route path="/damremoval" element={<DamRemoval />}/>
         <Route path="/dogriverday" element={<DogRiverDay />}/>
         <Route path="/jockeyhollow" element={<JockeyHollow />}/>
-      </Routes></HashRouter>
+      </Routes>
 
       <Footer />
     </div>

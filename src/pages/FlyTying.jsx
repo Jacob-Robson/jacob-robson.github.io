@@ -23,11 +23,11 @@ export default function FlyTying() {
               <br></br><br></br>
               $30 Beginner: (6:00-8:00 PM) Dewey Building @ National Life
               <br></br>
-              Thursday Feb. 4, 11, 18, 25 (weather date Thu March 4th)
+              Typically Thursdays in February - early March
               <br></br><br></br>
               $30 Intermediate: (6:00-8:00 PM) Dewey Building @ National Life
               <br></br>
-              Thursday March 11, 18, 25, April 1 (Weather date Thu Apr 8th)
+              Typically Thursdays in March - early April
             </p>
           </div>
           <img

@@ -25,7 +25,7 @@ export default function TroutCamp() {
               by Trout Unlimited, and well-known industry leaders like Orvis, Cortland Line, LL Bean, & Patagonia. 
               Media depictions of fly fishing regularly tell us that fly fishing is not only the most conservative 
               way to fish, but also the most fun. This program for teens between the ages of 13-16, will be held 
-              June 21-25, 2026 at the beautiful Quimby Country in Averill, VT.
+              mid-to-late June at the beautiful Quimby Country in Averill, VT.
             </p>
           </div>
         </div>

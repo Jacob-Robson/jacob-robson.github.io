@@ -1,7 +1,7 @@
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import "../components/Home/Home.css";
-import miRiver from "/miRiver.png";
+import homepage from "/homepage.jpg";
 import treePlanting from "/treePlanting.jpg";
 import anr from "/anr.jpg";
 import brooktroutart from "/brooktroutart.jpeg";
@@ -17,8 +17,8 @@ export default function Home() {
       {/* HERO SECTION */}
       <section className="hero">
         <img
-          src={miRiver}
-          alt="Brown Trout"
+          src={homepage}
+          alt="Vermont River with an angler in it"
           className="hero-image"
         />
 

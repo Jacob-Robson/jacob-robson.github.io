@@ -1,11 +1,17 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <script> // Script makes non-hashed paths get sent to correct location
+      const { origin, pathname, search, hash } = window.location;
+      if (pathname !== "/" && !hash) {
+        window.location.replace(origin + "/#" + pathname + search);
+      }
+    </script>
     <meta charset="UTF-8" />
     <link rel="icon" href="/favicon.ico?v=3" sizes="any">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>MadDogTU</title>
-    <script type="module" crossorigin src="/assets/index-wArZoVrT.js"></script>
+    <script type="module" crossorigin src="/assets/index-CJNh37-e.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-CONGNEmi.css">
   </head>
   <body>

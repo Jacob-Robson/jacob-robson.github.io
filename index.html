@@ -1,6 +1,12 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <script> // Script makes non-hashed paths get sent to correct location
+      const { origin, pathname, search, hash } = window.location;
+      if (pathname !== "/" && !hash) {
+        window.location.replace(origin + "/#" + pathname + search);
+      }
+    </script>
     <meta charset="UTF-8" />
     <link rel="icon" href="/favicon.ico?v=3" sizes="any">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />

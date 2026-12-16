@@ -15,6 +15,7 @@ import TreePlanting from "./pages/TreePlanting";
 import DamRemoval from "./pages/DamRemoval";
 import DogRiverDay from "./pages/DogRiverDay";
 import JockeyHollow from "./pages/JockeyHollow";
+import NotFound from "./pages/NotFound"
 
 export default function App() {
   return (
@@ -34,6 +35,8 @@ export default function App() {
         <Route path="/damremoval" element={<DamRemoval />}/>
         <Route path="/dogriverday" element={<DogRiverDay />}/>
         <Route path="/jockeyhollow" element={<JockeyHollow />}/>
+
+        <Route path="*" element={<NotFound />} />
       </Routes>
 
       <Footer />
